@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/dan-katel-fotsing-tankou-17b722253/"><img src="https://img.shields.io/badge/LinkedIn-Dan%20Fotsing-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="https://huggingface.co/dan-fotsing"><img src="https://img.shields.io/badge/Hugging%20Face-dan--fotsing-0b1626?style=flat-square&logo=huggingface&logoColor=FFD21E"/></a>
   <a href="mailto:fotsingkatel@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0b1626?style=flat-square&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Internship-April%202027-22c55e?style=flat-square"/>
