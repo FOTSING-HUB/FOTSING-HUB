@@ -32,7 +32,7 @@
 
 Platform that turns a pupil's draft story (scanned or typed) into a **personalized illustrated book** with a printable PDF.
 
-**My role:** core developer, I built **about half of the application**, including the full LLM generation pipeline (**Qwen3 14B via Ollama**, **FastAPI**) that turns the child's profile and draft into a **structured book JSON** (pages, characters, settings, image prompts with IDs that keep the illustrations consistent), which drives the image generation and the PDF layout.
+Full LLM generation pipeline (**Qwen3 14B via Ollama**, **FastAPI**) that turns the child's profile and draft into a **structured book JSON** (pages, characters, settings, image prompts with IDs that keep the illustrations consistent), which drives the image generation and the PDF layout.
 
 <img src="trustfolio-editor.png" width="100%"/>
 
@@ -47,7 +47,7 @@ Platform that turns a pupil's draft story (scanned or typed) into a **personaliz
 
 Documentation center of an NGO working in Cameroon, Togo and Benin, with an **AI assistant that answers questions on each report** and cites the page it found the answer on.
 
-**My role:** core developer, I built **about half of the platform**, including the documentation center fed by the annual reports (structured extraction of categories, countries, partners, themes), and I contributed to the **RAG assistant** now live in production.
+Documentation center fed by the annual reports (structured extraction of categories, countries, partners, themes) and a **RAG assistant** now live in production.
 
 <img src="cipcre-assistant.png" width="100%"/>
 
@@ -103,7 +103,7 @@ Five years of crimes reported in Chicago (**1.2 million records**) analysed with
 
 Learning platform for small businesses: courses, financing, mentoring, forum and an AI assistant.
 
-**My role:** core developer of the platform. Among the features I built:
+Main features:
 
 - **AI course generator**: 5-step workflow (context, objectives, structure, content & evaluations, video script) where generative AI drafts each step
 - **Search engine** across courses, mentors, forum and knowledge base
@@ -147,7 +147,7 @@ Personal cloud (**Nextcloud**) containerized and deployed on **AWS** with CI/CD,
 
 <br/>
 
-**StudyMatch**: peer-tutoring platform (MERN). My part: the tutor's *registered students* feature on the backend.
+**StudyMatch**: peer-tutoring platform (MERN), backend in Express and MongoDB.
 `Express` `MongoDB`
 
 
