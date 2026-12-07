@@ -32,7 +32,7 @@
 
 Platform that turns a pupil's draft story (scanned or typed) into a **personalized illustrated book** with a printable PDF.
 
-**My part:** the LLM generation pipeline (**Qwen3 14B via Ollama**, **FastAPI**). It turns the child's profile and draft into a **structured book JSON**: pages, characters, settings, and image prompts with IDs that keep the illustrations consistent. The JSON drives the image generation and the PDF layout.
+The LLM generation pipeline (**Qwen3 14B via Ollama**, **FastAPI**). It turns the child's profile and draft into a **structured book JSON**: pages, characters, settings, and image prompts with IDs that keep the illustrations consistent. The JSON drives the image generation and the PDF layout.
 
 <img src="trustfolio-editor.png" width="100%"/>
 
@@ -47,7 +47,7 @@ Platform that turns a pupil's draft story (scanned or typed) into a **personaliz
 
 Documentation center of an NGO working in Cameroon, Togo and Benin, with an **AI assistant that answers questions on each report** and cites the page it found the answer on.
 
-**My part:** built the document library from the annual reports (structured extraction of categories, countries, partners, themes) and contributed to the **RAG assistant**, now live in production.
+Built the document library from the annual reports (structured extraction of categories, countries, partners, themes) and contributed to the **RAG assistant**, now live in production.
 
 <img src="cipcre-assistant.png" width="100%"/>
 
@@ -77,7 +77,7 @@ Autonomous agent for the **GAIA benchmark** (Hugging Face AI Agents Course): it 
 
 Predicting the **severity of road accidents in France** from official ONISR data, to help target road-safety actions.
 
-**My part:** the **CatBoost** model and its **interpretation** (which factors drive severity).
+The **CatBoost** model and its **interpretation** (which factors drive severity).
 
 🔗 [View the repository](https://github.com/Sharankohli/road-accident-severity) · ESILV team project
 
