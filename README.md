@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Dan Fotsing – Data & AI Engineering Student · Full-Stack Developer" width="100%"/>
+  <img src="banner.svg" alt="Dan Fotsing – Data & AI Engineering Student · Full-Stack Developer" width="100%"/>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 - 🧠 I build **AI agents** and train **ML models**, then put them into production with the full-stack application and infrastructure around them
 - 🎯 Looking for a **4–6 month Data / AI internship starting April 2027**
 
-<p align="center"><img src="assets/stats.svg" width="100%"/></p>
+<p align="center"><img src="stats.svg" width="100%"/></p>
 
 ## 🧠 AI & Machine Learning projects
 
@@ -27,13 +27,13 @@
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/card-trustfolio.svg" width="100%"/>
+<img src="card-trustfolio.svg" width="100%"/>
 
 Platform that turns a pupil's draft story (scanned or typed) into a **personalized illustrated book** with a printable PDF.
 
 **My part:** the LLM generation pipeline (**Qwen3 14B via Ollama**, **FastAPI**). It turns the child's profile and draft into a **structured book JSON**: pages, characters, settings, and image prompts with IDs that keep the illustrations consistent. The JSON drives the image generation and the PDF layout.
 
-<img src="assets/trustfolio-editor.png" width="100%"/>
+<img src="trustfolio-editor.png" width="100%"/>
 
 🌐 [trustfoliokids.com](https://trustfoliokids.com) · in production
 
@@ -42,13 +42,13 @@ Platform that turns a pupil's draft story (scanned or typed) into a **personaliz
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/card-cipcre.svg" width="100%"/>
+<img src="card-cipcre.svg" width="100%"/>
 
 Documentation center of an NGO working in Cameroon, Togo and Benin, with an **AI assistant that answers questions on each report** and cites the page it found the answer on.
 
 **My part:** built the document library from the annual reports (structured extraction of categories, countries, partners, themes) and contributed to the **RAG assistant**, now live in production.
 
-<img src="assets/cipcre-assistant.png" width="100%"/>
+<img src="cipcre-assistant.png" width="100%"/>
 
 🌐 [cipcre.org](https://cipcre.org/documentation) · in production
 
@@ -59,7 +59,7 @@ Documentation center of an NGO working in Cameroon, Togo and Benin, with an **AI
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/card-agent.svg" width="100%"/>
+<img src="card-agent.svg" width="100%"/>
 
 Autonomous agent for the **GAIA benchmark** (Hugging Face AI Agents Course): it plans, calls tools (web search, files, code execution) and answers real-world questions.
 
@@ -72,7 +72,7 @@ Autonomous agent for the **GAIA benchmark** (Hugging Face AI Agents Course): it 
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/card-ml.svg" width="100%"/>
+<img src="card-ml.svg" width="100%"/>
 
 Predicting the **severity of road accidents in France** from official ONISR data, to help target road-safety actions.
 
@@ -87,7 +87,7 @@ Predicting the **severity of road accidents in France** from official ONISR data
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/card-chicago.svg" width="100%"/>
+<img src="card-chicago.svg" width="100%"/>
 
 Five years of crimes reported in Chicago (**1.2 million records**) analysed with the **KDD process**: cleaning, indicators, frequent pattern mining, forecasting, spatial hotspots, weather vs. crime, all gathered in an interactive dashboard.
 
@@ -98,7 +98,7 @@ Five years of crimes reported in Chicago (**1.2 million records**) analysed with
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/card-trustbusiness.svg" width="100%"/>
+<img src="card-trustbusiness.svg" width="100%"/>
 
 Learning platform for small businesses: courses, financing, mentoring, forum and an AI assistant.
 
@@ -109,7 +109,7 @@ Learning platform for small businesses: courses, financing, mentoring, forum and
 - **AI moderation** of the forum (Gemini + local fallback filter)
 - **PostgreSQL migration to production** (26+ tables, Drizzle) and Dokploy deployment
 
-<img src="assets/tb-generator.png" width="100%"/>
+<img src="tb-generator.png" width="100%"/>
 
 🌐 [business.trustprototype.cloud](https://business.trustprototype.cloud) · internship project
 
@@ -125,18 +125,18 @@ Learning platform for small businesses: courses, financing, mentoring, forum and
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/card-storage.svg" width="100%"/>
+<img src="card-storage.svg" width="100%"/>
 
 Self-hosted **S3-compatible object storage (RustFS)** behind the three platforms: book illustrations, generated PDFs and the CIPCRE document library (about **3,500 files / 1.5 GB**, private access policies).
 
-<img src="assets/storage.png" width="100%"/>
+<img src="storage.png" width="100%"/>
 
 `RustFS` `S3` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/card-cloud.svg" width="100%"/>
+<img src="card-cloud.svg" width="100%"/>
 
 Personal cloud (**Nextcloud**) containerized and deployed on **AWS** with CI/CD, then migrated to a fully local stack (MinIO, Gitea, private registry) with monitoring and a WAF.
 
