@@ -150,8 +150,6 @@ Personal cloud (**Nextcloud**) containerized and deployed on **AWS** with CI/CD,
 **StudyMatch**: peer-tutoring platform (MERN). My part: the tutor's *registered students* feature on the backend.
 `Express` `MongoDB`
 
-**Centralized course platform**: course materials and student resources in one place, replacing class WhatsApp groups.
-`React` `Node.js`
 
 </td>
 </tr>
