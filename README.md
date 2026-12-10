@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="banner.svg" alt="Dan Fotsing – Data & AI Engineering Student · Full-Stack Developer" width="100%"/>
+  <img src="banner.svg" alt="Dan Fotsing – Data & AI Engineering Student" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=LLM+pipelines+and+RAG+assistants+in+production;Machine+Learning+%C2%B7+AI+Agents+%C2%B7+Data+Engineering;Full-stack%3A+Next.js+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Data+analysis+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+Dashboards;Machine+Learning+%C2%B7+CatBoost+%C2%B7+SHAP+interpretation;LLM+pipelines+%C2%B7+RAG+assistants+%C2%B7+AI+Agents" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -11,66 +11,23 @@
   <a href="https://huggingface.co/dan-fotsing"><img src="https://img.shields.io/badge/Hugging%20Face-dan--fotsing-0b1626?style=flat-square&logo=huggingface&logoColor=FFD21E"/></a>
   <a href="mailto:fotsingkatel@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0b1626?style=flat-square&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Internship-April%202027-22c55e?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Work--study-Sept%202027-22c55e?style=flat-square"/>
 </p>
 
 ## About me
 
 - 🎓 Data & AI engineering student at **ESILV**
-- 💼 **AI / full-stack intern at TRUST SARL** since May 2026, in a Scrum team: LLM pipelines, RAG assistant, AI content generation and search shipped in **live products**
-- 🧠 I build **AI agents** and train **ML models**, then put them into production with the full-stack application and infrastructure around them
-- 🎯 Looking for a **4–6 month Data / AI internship starting April 2027**
+- 📊 **Data**: I clean, join and analyse large datasets with **SQL and Python**, build **dashboards** (Power BI certified) and turn results into clear recommendations
+- 🧠 **AI**: I train and interpret **ML models**, and build **LLM pipelines, RAG assistants and AI agents**
+- 💼 **AI intern at TRUST SARL** since May 2026, in a Scrum team: data extraction, RAG assistant and AI content generation shipped in **live products**
+- 🎯 Looking for a **4–6 month Data / AI internship starting April 2027** and a **work-study position from September 2027**
 
 <p align="center"><img src="stats.svg" width="100%"/></p>
 
-## 🧠 AI & Machine Learning projects
+## 📊 Data analysis & Machine Learning
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<img src="card-trustfolio.svg" width="100%"/>
-
-Platform that turns a pupil's draft story (scanned or typed) into a **personalized illustrated book** with a printable PDF.
-
-Full LLM generation pipeline (**Qwen3 14B via Ollama**, **FastAPI**) that turns the child's profile and draft into a **structured book JSON** (pages, characters, settings, image prompts with IDs that keep the illustrations consistent), which drives the image generation and the PDF layout.
-
-<img src="trustfolio-editor.png" width="100%"/>
-
-🌐 [trustfoliokids.com](https://trustfoliokids.com) · in production
-
-`LLM` `Ollama` `FastAPI` `OCR` `Prompt engineering`
-
-</td>
-<td width="50%" valign="top">
-
-<img src="card-cipcre.svg" width="100%"/>
-
-Documentation center of an NGO working in Cameroon, Togo and Benin, with an **AI assistant that answers questions on each report** and cites the page it found the answer on.
-
-Documentation center fed by the annual reports (structured extraction of categories, countries, partners, themes) and a **RAG assistant** now live in production.
-
-<img src="cipcre-assistant.png" width="100%"/>
-
-🌐 [cipcre.org](https://cipcre.org/documentation) · in production
-
-`RAG` `LLM` `Semantic search` `PDF processing`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="card-agent.svg" width="100%"/>
-
-Autonomous agent for the **GAIA benchmark** (Hugging Face AI Agents Course): it plans, calls tools (web search, files, code execution) and answers real-world questions.
-
-**Result:** **60%** on the final evaluation (certificate threshold: 30%).
-
-🤗 [Hugging Face Space](https://huggingface.co/spaces/dan-fotsing/SMOLAGENT) · personal project
-
-`AI agents` `smolagents` `Tool use` `Python`
-
-</td>
 <td width="50%" valign="top">
 
 <img src="card-ml.svg" width="100%"/>
@@ -86,37 +43,15 @@ Independent CatBoost check, **SHAP** interpretation, a ranked **risk map** and *
 `Machine Learning` `CatBoost` `SHAP` `scikit-learn` `Imbalanced data`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <img src="card-chicago.svg" width="100%"/>
 
-Five years of crimes reported in Chicago (**1.2 million records**) analysed with the **KDD process**: cleaning, indicators, frequent pattern mining, forecasting, spatial hotspots, weather vs. crime, all gathered in an interactive dashboard.
+Five years of crimes reported in Chicago (**1.2 million records**) analysed with the **KDD process**: cleaning, indicators, frequent pattern mining, forecasting, spatial hotspots, weather vs. crime, all gathered in an **interactive dashboard**.
 
 🔗 [View the repository](https://github.com/Sharankohli/chicago-crimes-project) · ESILV team project
 
-`Pandas` `Apriori` `Prophet` `OPTICS` `K-means` `Dash`
-
-</td>
-<td width="50%" valign="top">
-
-<img src="card-trustbusiness.svg" width="100%"/>
-
-Learning platform for small businesses: courses, financing, mentoring, forum and an AI assistant.
-
-Main features:
-
-- **AI course generator**: 5-step workflow (context, objectives, structure, content & evaluations, video script) where generative AI drafts each step
-- **Search engine** across courses, mentors, forum and knowledge base
-- **AI moderation** of the forum (Gemini + local fallback filter)
-- **PostgreSQL migration to production** (26+ tables, Drizzle) and Dokploy deployment
-
-<img src="tb-generator.png" width="100%"/>
-
-🌐 [business.trustprototype.cloud](https://business.trustprototype.cloud) · internship project
-
-`Generative AI` `Gemini` `Search` `TypeScript` `PostgreSQL`
+`Data analysis` `Pandas` `Apriori` `Prophet` `OPTICS` `K-means` `Dash`
 
 </td>
 </tr>
@@ -179,7 +114,79 @@ Paired gain of CatBoost over the baseline: **+0.055** (0.052–0.058). Stable ac
 
 `Python` `CatBoost` `scikit-learn` `SHAP` `Bootstrap CIs` `Grouped CV` `Imbalanced classification` · 🔗 [Repository](https://github.com/Sharankohli/road-accident-severity) · 📄 [Report (PDF)](https://github.com/Sharankohli/road-accident-severity/blob/main/report/Report_Group_DIA1.pdf)
 
-## 🛠️ Full-stack & infrastructure
+## 🧠 Generative AI & agents
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="card-cipcre.svg" width="100%"/>
+
+Documentation center of an NGO working in Cameroon, Togo and Benin, with an **AI assistant that answers questions on each report** and cites the page it found the answer on.
+
+Documentation center fed by the annual reports (structured extraction of categories, countries, partners, themes) and a **RAG assistant** now live in production.
+
+<img src="cipcre-assistant.png" width="100%"/>
+
+🌐 [cipcre.org](https://cipcre.org/documentation) · in production
+
+`RAG` `LLM` `Semantic search` `PDF processing`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="card-trustfolio.svg" width="100%"/>
+
+Platform that turns a pupil's draft story (scanned or typed) into a **personalized illustrated book** with a printable PDF.
+
+Full LLM generation pipeline (**Qwen3 14B via Ollama**, **FastAPI**) that turns the child's profile and draft into a **structured book JSON** (pages, characters, settings, image prompts with IDs that keep the illustrations consistent), which drives the image generation and the PDF layout.
+
+<img src="trustfolio-editor.png" width="100%"/>
+
+🌐 [trustfoliokids.com](https://trustfoliokids.com) · in production
+
+`LLM` `Ollama` `FastAPI` `OCR` `Prompt engineering`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="card-agent.svg" width="100%"/>
+
+Autonomous agent for the **GAIA benchmark** (Hugging Face AI Agents Course): it plans, calls tools (web search, files, code execution) and answers real-world questions.
+
+**Result:** **60%** on the final evaluation (certificate threshold: 30%).
+
+🤗 [Hugging Face Space](https://huggingface.co/spaces/dan-fotsing/SMOLAGENT) · personal project
+
+`AI agents` `smolagents` `Tool use` `Python`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="card-trustbusiness.svg" width="100%"/>
+
+Learning platform for small businesses: courses, financing, mentoring, forum and an AI assistant.
+
+Main features:
+
+- **AI course generator**: 5-step workflow (context, objectives, structure, content & evaluations, video script) where generative AI drafts each step
+- **Search engine** across courses, mentors, forum and knowledge base
+- **AI moderation** of the forum (Gemini + local fallback filter)
+- **PostgreSQL migration to production** (26+ tables, Drizzle) and Dokploy deployment
+
+<img src="tb-generator.png" width="100%"/>
+
+🌐 [business.trustprototype.cloud](https://business.trustprototype.cloud) · internship project
+
+`Generative AI` `Gemini` `Search` `TypeScript` `PostgreSQL`
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Data infrastructure & deployment
 
 <table>
 <tr>
@@ -204,29 +211,29 @@ Personal cloud (**Nextcloud**) containerized and deployed on **AWS** with CI/CD,
 
 `Docker` `GitHub Actions` `AWS` `Nginx` `Loki`
 
-<br/>
-
-**StudyMatch**: peer-tutoring platform (MERN), backend in Express and MongoDB.
-`Express` `MongoDB`
-
-
 </td>
 </tr>
 </table>
 
 ## Tech stack
 
+- **Data** · SQL · PostgreSQL · Python (Pandas) · Power BI · Google Analytics · Excel
+- **Machine Learning** · scikit-learn · CatBoost · SHAP · Prophet
+- **Generative AI** · LLM (GPT, Claude, Gemini, Ollama) · RAG · embeddings · smolagents · LangGraph
+- **Deployment** · FastAPI · Docker · GitHub Actions · AWS
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,postgres,mongodb,nextjs,react,ts,nodejs,bun,docker,githubactions,aws,nginx,linux&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,postgres,mongodb,fastapi,docker,githubactions,aws,linux&perline=10&theme=dark" />
 </p>
 
 ## Certifications
 
 | | Certification | Issuer |
 |---|---|---|
-| 🤗 | AI Agents Course: *Fundamentals of Agents* + final GAIA agent (60%) | Hugging Face |
+| 📊 | Power BI | Microsoft |
 | 📊 | Google Analytics Certification | Google Skillshop |
 | 📈 | Google Analytics 4: Course & Certification | Enablers |
+| 🤗 | AI Agents Course: *Fundamentals of Agents* + final GAIA agent (60%) | Hugging Face |
 | 🔄 | Scrum: Agile methodology | Enablers |
 | ⏳ | *In progress:* Databricks Generative AI Engineer Associate | Databricks |
 
