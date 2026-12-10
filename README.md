@@ -75,13 +75,19 @@ Autonomous agent for the **GAIA benchmark** (Hugging Face AI Agents Course): it 
 
 <img src="card-ml.svg" width="100%"/>
 
-Predicting the **severity of road accidents in France** from official ONISR data, to help target road-safety actions.
+Predicting which people involved in French road accidents are **killed or seriously injured**, from **871,115 people** in official ONISR records (2019–2025), to show road authorities where to act first.
 
-The **CatBoost** model and its **interpretation** (which factors drive severity).
+**Result:** final **CatBoost** reaches **PR-AUC 0.630** on unseen years 2024–2025, **+0.055** over a logistic baseline, with 88% of severe cases detected.
+
+- **Independent CatBoost** rebuild (17-setting search): PR-AUC 0.6471 vs 0.6469 for the team model, confirming the result
+- **SHAP and permutation importance** turned into a ranked **risk map**: on 80 km/h roads, 2 in 3 people are killed or seriously injured
+- **5 recommendations** for road-safety authorities and a demo explaining each prediction
+
+<img src="road-final-test.png" width="100%"/>
 
 🔗 [View the repository](https://github.com/Sharankohli/road-accident-severity) · ESILV team project
 
-`Machine Learning` `CatBoost` `scikit-learn` `Pandas`
+`Machine Learning` `CatBoost` `SHAP` `scikit-learn` `Imbalanced data`
 
 </td>
 </tr>
