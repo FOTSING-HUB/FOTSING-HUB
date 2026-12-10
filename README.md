@@ -79,13 +79,9 @@ Predicting which people involved in French road accidents are **killed or seriou
 
 **Result:** final **CatBoost** reaches **PR-AUC 0.630** on unseen years 2024–2025, **+0.055** over a logistic baseline, with 88% of severe cases detected.
 
-- **Independent CatBoost** rebuild (17-setting search): PR-AUC 0.6471 vs 0.6469 for the team model, confirming the result
-- **SHAP and permutation importance** turned into a ranked **risk map**: on 80 km/h roads, 2 in 3 people are killed or seriously injured
-- **5 recommendations** for road-safety authorities and a demo explaining each prediction
+Independent CatBoost check, **SHAP** interpretation, a ranked **risk map** and **5 recommendations** for road-safety authorities.
 
-<img src="road-final-test.png" width="100%"/>
-
-🔗 [View the repository](https://github.com/Sharankohli/road-accident-severity) · ESILV team project
+📊 [Deep dive with charts](#-deep-dive-road-accident-severity-prediction) · 🔗 [Repository](https://github.com/Sharankohli/road-accident-severity) · ESILV team project
 
 `Machine Learning` `CatBoost` `SHAP` `scikit-learn` `Imbalanced data`
 
@@ -125,6 +121,63 @@ Main features:
 </td>
 </tr>
 </table>
+
+## 🚦 Deep dive: road-accident severity prediction
+
+**Question:** among the people involved in an injury road accident in France, who will be **killed or seriously injured (KSI)**, and which situations should road authorities treat first?
+**Data:** official ONISR police records 2019–2025, 28 open CSV files joined into **871,115 people** in 382,721 accidents. Only **18%** are KSI, so the target is imbalanced and models are scored with **PR-AUC**.
+
+### Method
+- **Train on 2019–2023, test once on 2024–2025**, as in real use: the test years were never used to choose a model or a threshold
+- **5-fold cross-validation grouped by accident**, so people from the same crash never sit on both sides
+- Preprocessing (394 columns) fitted **inside each fold**, with leakage demonstrations
+- Baselines → AutoML grid search → bagging, boosting, voting, nested stacking → **CatBoost** (NeurIPS 2018, native handling of 32 categorical columns)
+- **95% confidence intervals** by bootstrapping whole accidents, and paired comparisons between models
+
+### Results on the unseen years 2024–2025
+
+| Model | PR-AUC (95% CI) | Recall |
+|---|---|---|
+| No-skill level | 0.18 | – |
+| Logistic baseline | 0.575 (0.570–0.580) | 0.88 |
+| Random forest | 0.604 | 0.88 |
+| Gradient boosting | 0.617 | 0.88 |
+| **CatBoost (final)** | **0.630 (0.626–0.635)** | **0.88** |
+
+Paired gain of CatBoost over the baseline: **+0.055** (0.052–0.058). Stable across years: 0.636 in 2024, 0.625 in 2025.
+
+<p align="center">
+  <img src="road-pr-curves.png" width="49%"/>
+  <img src="road-risk-factors.png" width="49%"/>
+</p>
+
+### Model check, interpretation and recommendations
+- **Independent CatBoost rebuild** with a 17-setting two-stage search: PR-AUC **0.6471** vs **0.6469** for the team's final model. Two separate implementations agree, so the result does not depend on one codebase or one lucky setting
+- Found that both models ran CatBoost in **Plain**, not **Ordered**, boosting (only one of the paper's two ideas), checked on the fitted model and documented as a limitation
+- **Permutation importance and SHAP** measured on accidents the model never saw: road-user type, safety equipment, obstacles, age and speed limit drive severity; time of day adds little once the place is known
+
+<p align="center">
+  <img src="road-importance.png" width="70%"/>
+</p>
+
+**Risk map** (road user × speed limit × obstacle, situations with ≥ 300 people, 95% Wilson intervals). On 80 km/h rural roads, about **2 in 3** people involved are killed or seriously injured, almost 4 times the average:
+
+| Road user | Speed limit | Obstacle hit | People | KSI rate |
+|---|---|---|---:|---:|
+| Pedestrian | 90–110 km/h | none | 565 | **81%** |
+| Motorcycle | 80 km/h | obstacle | 2,375 | **78%** |
+| Pedestrian | 80 km/h | none | 892 | **76%** |
+| Motorcycle | 80 km/h | none | 7,933 | **68%** |
+| Bicycle | 80 km/h | none | 2,519 | **67%** |
+| Car | 80 km/h | tree | 4,502 | **65%** |
+
+**5 recommendations for road-safety authorities:** treat trees and roadside obstacles on 80 km/h roads · protect motorcyclists on rural roads · separate pedestrians and cyclists from fast traffic · in towns, focus on pedestrians at 50 km/h because of their volume (≈ 9,900 severe cases in 5 years) · use the model to rank situations, never to blame a place or a person.
+
+**Demo:** the final model scores real people from the test years and shows the 3 factors that raise each score most.
+
+<img src="road-demo.png" width="100%"/>
+
+`Python` `CatBoost` `scikit-learn` `SHAP` `Bootstrap CIs` `Grouped CV` `Imbalanced classification` · 🔗 [Repository](https://github.com/Sharankohli/road-accident-severity) · 📄 [Report (PDF)](https://github.com/Sharankohli/road-accident-severity/blob/main/report/Report_Group_DIA1.pdf)
 
 ## 🛠️ Full-stack & infrastructure
 
