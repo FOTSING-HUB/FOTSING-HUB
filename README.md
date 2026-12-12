@@ -120,6 +120,28 @@ Paired gain of CatBoost over the baseline: **+0.055** (0.052–0.058). Stable ac
 <tr>
 <td width="50%" valign="top">
 
+<img src="card-trustworthy.svg" width="100%"/>
+
+When can a company trust a figure written by AI? **Six LLMs** turn **20 revenue questions** into SQL, and each answer is compared with an independently checked reference.
+
+**Result:** a **2-of-3 vote** that hands over to a person when there is no majority gave **20/20** right answers, against **17/20** for the cheapest model alone. Small test: the true error rate could still reach 16% (95% interval).
+
+🔗 [See the presentation](https://github.com/FOTSING-HUB/trustworthy-ai) · [Repository](https://github.com/TPautras/Next-Gen-AI) · ESILV team project
+
+`LLM evaluation` `Text-to-SQL` `Python` `SQLite` `Groq` `OpenRouter`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/FOTSING-HUB/trustworthy-ai"><img src="https://raw.githubusercontent.com/FOTSING-HUB/trustworthy-ai/main/assets/hero.svg" alt="One of these two figures is wrong: two AI models answered 1,194.10 euros, the correct figure is 5,589.80 euros" width="100%"/></a>
+
+<img src="https://raw.githubusercontent.com/FOTSING-HUB/trustworthy-ai/main/assets/vote.svg" alt="Two models of three must agree, or an analyst answers" width="100%"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <img src="card-cipcre.svg" width="100%"/>
 
 Documentation center of an NGO working in Cameroon, Togo and Benin, with an **AI assistant that answers questions on each report** and cites the page it found the answer on.
