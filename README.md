@@ -122,22 +122,23 @@ Paired gain of CatBoost over the baseline: **+0.055** (0.052–0.058). Stable ac
 
 <img src="card-trustworthy.svg" width="100%"/>
 
-When can a company trust a figure written by AI, **at the lowest cost**? **Six LLMs** turn **20 revenue questions** into SQL, and each answer is compared with an independently checked reference.
+Companies want AI to answer data questions, without overpaying and without sending a customer a wrong figure. This project **routes** each question to the cheapest reliable LLM, makes three models **vote** when the figure matters, and calls a person when they disagree.
 
-**Result:** a **2-of-3 vote** that hands over to a person when there is no majority gave **20/20** right answers, against **17/20** for the cheapest model alone. Small test: the true error rate could still reach 16% (95% interval).
-
-**Cost:** routing each question to the cheapest reliable model cut the cost of calls by about **24%** at equal accuracy on the test.
+**Results on 20 questions:**
+- **−24%** cost of calls with routing, still 20/20 right
+- **3 → 0** wrong answers with a 2-of-3 vote, against the cheapest model alone
+- **15/20** right and none wrong when the best model is withdrawn
 
 🔗 [See the presentation](https://github.com/FOTSING-HUB/trustworthy-ai) · [Repository](https://github.com/TPautras/Next-Gen-AI) · ESILV team project
 
-`LLM evaluation` `Text-to-SQL` `Python` `SQLite` `Groq` `OpenRouter`
+`LLM evaluation` `Text-to-SQL` `Model routing` `Python` `SQLite` `Groq` `OpenRouter`
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/FOTSING-HUB/trustworthy-ai"><img src="https://raw.githubusercontent.com/FOTSING-HUB/trustworthy-ai/main/assets/hero.svg" alt="One of these two figures is wrong: two AI models answered 1,194.10 euros, the correct figure is 5,589.80 euros" width="100%"/></a>
 
-<img src="https://raw.githubusercontent.com/FOTSING-HUB/trustworthy-ai/main/assets/vote.svg" alt="Two models of three must agree, or an analyst answers" width="100%"/>
+<img src="https://raw.githubusercontent.com/FOTSING-HUB/trustworthy-ai/main/assets/benefits.svg" alt="24% lower cost, wrong answers from 3 to 0 out of 20, 15 of 20 still right when the best model is gone" width="100%"/>
 
 </td>
 </tr>
