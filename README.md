@@ -122,9 +122,11 @@ Paired gain of CatBoost over the baseline: **+0.055** (0.052–0.058). Stable ac
 
 <img src="card-trustworthy.svg" width="100%"/>
 
-When can a company trust a figure written by AI? **Six LLMs** turn **20 revenue questions** into SQL, and each answer is compared with an independently checked reference.
+When can a company trust a figure written by AI, **at the lowest cost**? **Six LLMs** turn **20 revenue questions** into SQL, and each answer is compared with an independently checked reference.
 
 **Result:** a **2-of-3 vote** that hands over to a person when there is no majority gave **20/20** right answers, against **17/20** for the cheapest model alone. Small test: the true error rate could still reach 16% (95% interval).
+
+**Cost:** routing each question to the cheapest reliable model cut the cost of calls by about **24%** at equal accuracy on the test.
 
 🔗 [See the presentation](https://github.com/FOTSING-HUB/trustworthy-ai) · [Repository](https://github.com/TPautras/Next-Gen-AI) · ESILV team project
 
